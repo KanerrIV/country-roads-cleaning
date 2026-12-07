@@ -921,7 +921,7 @@ def homepage_main() -> str:
         <div class="hero-copy">
           <p class="eyebrow">House cleaning in Kenova, Huntington &amp; the Tri-State</p>
           <h1 id="page-title">Get Your Evenings and Weekends Back Without Letting the House Fall Behind</h1>
-          <p class="subhead">Women-owned and local. Country Roads Cleaning Solutions cleans homes and small businesses from our base in Kenova.</p>
+          <p class="subhead">We handle the dusting, scrubbing, and floors on a schedule that fits your week, so you come home to a clean house instead of a chore list.</p>
           <div class="trust-row">
             <span>Mon–Fri, 8:00 AM–5:00 PM</span>
             <span>Licensed and insured</span>
